@@ -1,6 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
 html {
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
   background-color: hsl(222 55% 0%);
   color: hsl(220 100% 98%);
 }
@@ -76,7 +76,7 @@ footer {
 }
 
 .container::after {
-  content: '';
+  content: "";
   clear: both;
   display: table;
 }
@@ -180,11 +180,7 @@ footer {
   padding-bottom: 6px;
   font-weight: 700;
   border-width: 3px;
-  border-image: linear-gradient(
-    to right,
-    var(--primary),
-    var(--secondary)
-  );
+  border-image: linear-gradient(to right, var(--primary), var(--secondary));
   border-image-slice: 1;
 }
 
@@ -197,7 +193,7 @@ footer {
 .form__field:invalid {
   box-shadow: none;
 }
-#login_title{
+#login_title {
   margin-right: auto;
 }
 #chat-box {
@@ -250,4 +246,95 @@ footer {
 }
 .hidden {
   display: none;
+}
+#board {
+  margin-left: auto;
+  margin-right: auto;
+  width: 375px;
+  height: 375px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 5px;
+}
+
+/* Tic Tac Toe Board */
+
+#board {
+  margin-left: auto;
+  margin-right: auto;
+  width: 375px;
+  height: 375px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 8px;
+}
+
+/* Squares */
+
+.square {
+  width: 120px;
+  height: 120px;
+  border: 2px solid hsl(220 26% 31%);
+  background-color: hsl(222 55% 5%);
+  font-size: 48px;
+  font-weight: bold;
+  color: hsl(200 80% 60%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+/* Hover glow */
+
+.square:hover {
+  background-color: hsl(222 55% 8%);
+  border-color: hsl(200 80% 50%);
+  box-shadow: 0 0 10px hsl(200 80% 40%);
+}
+
+/* Restart button */
+
+#restartBtn {
+  display: block;
+  margin: 20px auto;
+  height: 40px;
+  width: 150px;
+  background-color: hsl(222 55% 5%);
+  border: 1px solid hsl(220 26% 31%);
+  border-radius: 30px;
+  font-size: 16px;
+  color: hsl(220 100% 98%);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#restartBtn:hover {
+  background-color: hsl(200 80% 25%);
+  border-color: hsl(200 80% 40%);
+  box-shadow: 0 0 10px hsl(200 80% 40%);
+}
+
+/* TicTacToe container */
+
+#tictactoe {
+  margin-right: auto;
+  border: 1px solid hsl(220 26% 31%);
+  background-color: hsl(220 35% 10%);
+  color: hsl(220 35% 73%);
+  border-radius: 10px;
+  padding: 20px;
+}
+#restartButton {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  height: 40px;
+  width: 150px;
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 40px;
+  font-size: 18px;
 }
